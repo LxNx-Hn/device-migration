@@ -1,0 +1,3 @@
+migration-kit/
+__pycache__/
+*.py[cod]
